@@ -1,0 +1,28 @@
+test_01_read_sixty (test_api.ApiTests.test_01_read_sixty) ... ok
+test_02_bad_password (test_api.ApiTests.test_02_bad_password) ... ok
+test_03_public_write_denied (test_api.ApiTests.test_03_public_write_denied) ... ok
+test_04_crud_lifecycle (test_api.ApiTests.test_04_crud_lifecycle) ... ok
+test_05_invalid_volume (test_api.ApiTests.test_05_invalid_volume) ... ok
+test_06_invalid_date (test_api.ApiTests.test_06_invalid_date) ... ok
+test_07_tampered_token (test_api.ApiTests.test_07_tampered_token) ... ok
+test_08_missing_record (test_api.ApiTests.test_08_missing_record) ... ok
+test_09_static_security (test_api.ApiTests.test_09_static_security) ... ok
+test_10_health (test_api.ApiTests.test_10_health) ... ok
+test_render_requires_database (test_wsgi.ConfigurationTests.test_render_requires_database) ... ok
+test_render_requires_secrets (test_wsgi.ConfigurationTests.test_render_requires_secrets) ... ok
+test_01_read_sixty (test_wsgi.WsgiTests.test_01_read_sixty) ... ok
+test_02_bad_password (test_wsgi.WsgiTests.test_02_bad_password) ... ok
+test_03_public_write_denied (test_wsgi.WsgiTests.test_03_public_write_denied) ... ok
+test_04_crud_lifecycle (test_wsgi.WsgiTests.test_04_crud_lifecycle) ... ok
+test_05_invalid_volume (test_wsgi.WsgiTests.test_05_invalid_volume) ... ok
+test_06_invalid_date (test_wsgi.WsgiTests.test_06_invalid_date) ... ok
+test_07_tampered_token (test_wsgi.WsgiTests.test_07_tampered_token) ... ok
+test_08_missing_record (test_wsgi.WsgiTests.test_08_missing_record) ... ok
+test_09_static_security (test_wsgi.WsgiTests.test_09_static_security) ... ok
+test_10_health (test_wsgi.WsgiTests.test_10_health) ... ok
+test_11_oversize (test_wsgi.WsgiTests.test_11_oversize) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 1.025s
+
+OK
